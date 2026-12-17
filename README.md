@@ -38,7 +38,9 @@ cd server && npm test                         # run tests
 ```
 
 ## Screenshots
-_Add screenshots / demo link here._
+
+<img width="1898" height="1020" alt="Screenshot 2026-12-17 142428" src="https://github.com/user-attachments/assets/6efd0d56-de2a-416d-9528-6ff137ef4a6c" />
+
 
 ## Known Limitations
 - No authentication; expenses are shared globally
